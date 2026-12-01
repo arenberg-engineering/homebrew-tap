@@ -17,23 +17,23 @@ class Engra < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.74/engra-0.4.74-macos-arm64.tar.gz"
-      sha256 "1116a5237434d0c793c7a50756f8c3d7cc6a9bc4be6df2136619573c80500a57"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-macos-arm64.tar.gz"
+      sha256 "e25845d01f243ce9273ef7e0eedec4bf7c2ebe375d63bf06510875dbfa2ff6c1"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.74/engra-0.4.74-macos-x64.tar.gz"
-      sha256 "ea1264c4ab75e772e31660335eb50e40c0dceaac1aceb3f760cd672ee327c3f9"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-macos-x64.tar.gz"
+      sha256 "f225f5dfb657dee7f30a04211517c52dd90e42360126b391c676533033f23fae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.74/engra-0.4.74-linux-arm64.tar.gz"
-      sha256 "85f60d8bcdee546743b6047d560cd562181365e5e747eb1925bfc4a56a5f1f39"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-linux-arm64.tar.gz"
+      sha256 "bea17b91a6e845b154f87ddfb83078405645affb40e3dbac5a521221d6c5bda8"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.74/engra-0.4.74-linux-x64.tar.gz"
-      sha256 "7355feb6aa05c203311fbe132ba758ef919bb2b542e127dec0cf7ae2acef59c7"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-linux-x64.tar.gz"
+      sha256 "8aa9e30db369a40a83e22b8935834b0febbd7c65795579accfbe92c1270dfe35"
     end
   end
 
@@ -55,8 +55,9 @@ class Engra < Formula
       Terms of Use: engra legal --terms
 
       Before uninstalling, run `engra logout` to remove saved credentials from
-      the OS keychain. Settings and link state stay in ~/.config/engra (and
-      doctor records in ~/.engra); remove them to clear everything.
+      the OS keychain. CLI settings stay in ~/.config/engra, and local session
+      cache plus `engra doctor --fix` repair logs stay in ~/.engra (run
+      `engra doctor --clean` or delete both directories to remove all local data).
     EOS
   end
 
