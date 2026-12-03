@@ -17,23 +17,23 @@ class Engra < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-macos-arm64.tar.gz"
-      sha256 "e25845d01f243ce9273ef7e0eedec4bf7c2ebe375d63bf06510875dbfa2ff6c1"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.76/engra-0.4.76-macos-arm64.tar.gz"
+      sha256 "845e4d477133152c50907d6febbaac206b9ba38893ac474bea134b16179c827d"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-macos-x64.tar.gz"
-      sha256 "f225f5dfb657dee7f30a04211517c52dd90e42360126b391c676533033f23fae"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.76/engra-0.4.76-macos-x64.tar.gz"
+      sha256 "f8b44cccaa15a8eb6d85022ed7b0987a463e2af6cc846bfa39cba1a2c586eeec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-linux-arm64.tar.gz"
-      sha256 "bea17b91a6e845b154f87ddfb83078405645affb40e3dbac5a521221d6c5bda8"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.76/engra-0.4.76-linux-arm64.tar.gz"
+      sha256 "01cd2519d27026d09c2115252e5e599d73dbb3bb2d2eda06f092a144f8e56a57"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.75/engra-0.4.75-linux-x64.tar.gz"
-      sha256 "8aa9e30db369a40a83e22b8935834b0febbd7c65795579accfbe92c1270dfe35"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.76/engra-0.4.76-linux-x64.tar.gz"
+      sha256 "3f683ceaf6223e7ee1e24e11f8e2dcc75f3da0fb871e6392baff8cc996554d34"
     end
   end
 
@@ -57,7 +57,8 @@ class Engra < Formula
       Before uninstalling, run `engra logout` to remove saved credentials from
       the OS keychain. CLI settings stay in ~/.config/engra, and local session
       cache plus `engra doctor --fix` repair logs stay in ~/.engra (run
-      `engra doctor --clean` or delete both directories to remove all local data).
+      `engra doctor --records` to inspect repair logs, and run
+      `engra doctor --clean` or delete both directories to remove local data).
     EOS
   end
 
