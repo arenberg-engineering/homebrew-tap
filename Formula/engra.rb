@@ -9,6 +9,7 @@ class Engra < Formula
   homepage "https://engra.io"
   # Proprietary software of Arenberg AG, all rights reserved (LICENSE.txt).
   license :cannot_represent
+  revision 1
 
   livecheck do
     url :stable
@@ -37,6 +38,10 @@ class Engra < Formula
     end
   end
 
+  # Keep bundled @rpath LC_ID_DYLIB install names intact so Homebrew does not
+  # ad-hoc re-sign notarized Developer ID libraries under libexec/_internal/.
+  preserve_rpath
+
   def install
     libexec.install "engra", "_internal"
     if (libexec/"_internal/engra-shim").exist?
@@ -63,8 +68,33 @@ class Engra < Formula
   end
 
   test do
+    ENV["ENGRA_NO_DAEMON"] = "1"
+    ENV["ENGRA_DAEMON_MODE"] = "0"
     assert_equal "engra #{version}", shell_output("#{bin}/engra --version").strip
     assert_match "doctor", shell_output("#{bin}/engra --help")
     assert_match "Arenberg AG", shell_output("#{bin}/engra legal")
+    assert_match "--records", shell_output("#{bin}/engra doctor --help")
+    assert_match "--workspace", shell_output("#{bin}/engra code --help")
+
+    if OS.mac?
+      launcher_sig = Utils.popen_read("/usr/bin/codesign", "-dv", "#{libexec}/engra", err: :out)
+      if (match = launcher_sig.match(/^TeamIdentifier=([A-Z0-9]{10})$/))
+        expected_team = match[1]
+        macho_magics = %w[feedface cefaedfe feedfacf cffaedfe cafebabe bebafeca]
+        macho_count = 0
+        libexec.find do |pn|
+          next if pn.symlink? || !pn.file?
+
+          magic = pn.binread(4)&.unpack1("H*")
+          next unless macho_magics.include?(magic)
+
+          macho_count += 1
+          sig_info = Utils.popen_read("/usr/bin/codesign", "-dv", pn.to_s, err: :out)
+          assert_match(/^TeamIdentifier=#{Regexp.escape(expected_team)}$/, sig_info,
+                       "#{pn.relative_path_from(libexec)} lost TeamIdentifier=#{expected_team}")
+        end
+        assert_operator macho_count, :>, 0
+      end
+    end
   end
 end
