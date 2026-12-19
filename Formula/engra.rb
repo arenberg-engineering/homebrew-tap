@@ -9,7 +9,6 @@ class Engra < Formula
   homepage "https://engra.io"
   # Proprietary software of Arenberg AG, all rights reserved (LICENSE.txt).
   license :cannot_represent
-  revision 1
 
   livecheck do
     url :stable
@@ -18,23 +17,23 @@ class Engra < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.81/engra-0.4.81-macos-arm64.tar.gz"
-      sha256 "13faecf69c9a3c4742e38ec3bc9e723ed8dfb55cb0d68f9d8506c777231fa782"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.82/engra-0.4.82-macos-arm64.tar.gz"
+      sha256 "382939c4bf771f2bf9489cf6fb8d83d97b37faa2dba595e4dd6537918f26b1ee"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.81/engra-0.4.81-macos-x64.tar.gz"
-      sha256 "17bece780f0c776d55d6b7c13146d684bd8e0639bcbf55e1eda8697b9537884d"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.82/engra-0.4.82-macos-x64.tar.gz"
+      sha256 "86062738d3fee2136517d78db7c6a5e1bd13bb13ac00f1ddedb200a6d6a1f2b8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.81/engra-0.4.81-linux-arm64.tar.gz"
-      sha256 "b26654955db17cbe949080671db4e928776d59d205a811a7ef775b689ce970d2"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.82/engra-0.4.82-linux-arm64.tar.gz"
+      sha256 "346fa2c32d745c19a95179159407727dc6531b7a9268fb4471ddb729eb822de0"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.81/engra-0.4.81-linux-x64.tar.gz"
-      sha256 "3c2c05c6991b44ee6654655c32f92d83f992a5dd383d4383094d32edbfa6f084"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.82/engra-0.4.82-linux-x64.tar.gz"
+      sha256 "40b58f294d32266351f53affe97b6929e566409dfc2cc89254ced95f81b6b781"
     end
   end
 
