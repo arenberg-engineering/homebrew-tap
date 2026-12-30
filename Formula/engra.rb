@@ -17,23 +17,23 @@ class Engra < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.85/engra-0.4.85-macos-arm64.tar.gz"
-      sha256 "d3385da312e89238e5320f62d9780523b991fdcd7d9532d2dda9fb000f70840c"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.86/engra-0.4.86-macos-arm64.tar.gz"
+      sha256 "720319dc149cb0a81a9b7f6de69c62bf90c9cb5472b39f7c5f545219dd96bacf"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.85/engra-0.4.85-macos-x64.tar.gz"
-      sha256 "80560403571d31e4d8ebde0b4eeb86f31a76c60b3a802867e6f6caec266a5398"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.86/engra-0.4.86-macos-x64.tar.gz"
+      sha256 "3b70466bf66fc0e5670e5da25e0d25d8f594dfe4c757129e51dcb80e02f33ed3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.85/engra-0.4.85-linux-arm64.tar.gz"
-      sha256 "189a7c74744773c07c60359f190550b431cd1e3f30b02241b6b243136f2cc4fd"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.86/engra-0.4.86-linux-arm64.tar.gz"
+      sha256 "6500b564b8540abac8beca9e348375c7b499afb04af771ecea8760fbe7b3c331"
     end
     on_intel do
-      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.85/engra-0.4.85-linux-x64.tar.gz"
-      sha256 "aef899508058c3c7cec1714bdab110cd3c50852fafafd0a218524915c58b3312"
+      url "https://github.com/arenberg-engineering/engra-releases/releases/download/v0.4.86/engra-0.4.86-linux-x64.tar.gz"
+      sha256 "03642f666a785cac2803680ad3d1a93e386db3507feb665caa0b9b765e4288f9"
     end
   end
 
